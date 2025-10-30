@@ -1,0 +1,5 @@
+{
+  "name": "Créateur de CV IA",
+  "description": "Un outil basé sur l'IA pour transformer des notes brutes sur votre expérience en un CV professionnel et soigné. Comprend un 'Mode Réflexion' pour une rédaction de haute qualité et un chatbot pour des conseils de carrière.",
+  "requestFramePermissions": []
+}
